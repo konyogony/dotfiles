@@ -9,7 +9,7 @@ ExecStart=/home/kony/Documents/GitHub/daemon/target/release/wayclip-daemon
 Restart=on-failure
 RestartSec=5s
 Type=notify
-PassEnvironment=WAYLAND_DISPLAY XDG_CURRENT_DESKTOP XDG_SESSION_TYPE
+PassEnvironment=WAYLAND_DISPLAY XDG_CURRENT_DESKTOP XDG_SESSION_TYPE HYPRLAND_INSTANCE_SIGNATURE
 Environment="RUST_LOG=trace,gilrs=warn,gilrs_core=warn"
 Environment=GLOBAL_HOTKEY_APP_ID=com.wayclip.daemon
 StandardOutput=journal

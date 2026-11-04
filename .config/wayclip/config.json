@@ -1,8 +1,8 @@
 {
-  "v": "0.1.4",
+  "v": "0.1.5",
   "api": {
     "enabled": true,
-    "url": "https://api.wayclip.com/"
+    "url": "https://api.wayclip.test/"
   },
   "recording": {
     "video": {
@@ -46,8 +46,8 @@
     "video_format": "MKV"
   },
   "shortcuts": {
-    "save_clip": "ALT+c",
-    "save_clip_controller": null
+    "save_clip": "ALT+C",
+    "save_clip_controller": "South+Select"
   },
   "game_discovery": {
     "enabled": true,
