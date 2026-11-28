@@ -1,5 +1,5 @@
 {
-  "v": "0.1.5",
+  "v": "0.1.7",
   "api": {
     "enabled": true,
     "url": "https://api.wayclip.test/"
@@ -26,7 +26,7 @@
         "enabled": true
       },
       "background": {
-        "level": 0.75,
+        "level": 0.45,
         "node_name": "alsa_output.usb-HP__Inc_HyperX_Cloud_Alpha_Wireless_00000001-00.analog-stereo",
         "enabled": true
       }
@@ -43,7 +43,7 @@
       "max_clips": 0,
       "prune": "Disabled"
     },
-    "video_format": "MKV"
+    "video_format": "MP4"
   },
   "shortcuts": {
     "save_clip": "ALT+C",
